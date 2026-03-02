@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Zendo</title>
+    <!-- link bootstrap css -->
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <!-- link js bootstrap -->
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- link cdn icon bootstrap -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- link google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Siemreap&display=swap" rel="stylesheet">
+    <!-- all link file css -->
+    <!-- link header css -->
+    <link rel="stylesheet" href="./style/header.css">
+    <!-- link banner css -->
+    <link rel="stylesheet" href="./style/banner.css">
+    <!-- link footer css -->
+    <link rel="stylesheet" href="./style/footer.css">
+</head>
+<body>
+    <!-- header -->
+    <header class="container-fluid position-sticky top-0 z-3 bg-light p-0">
+        <nav id="nav-top" class="container navbar px-3 px-lg-0 p-0">
+            <!-- menu -->
+            <ul class="nav d-none d-lg-flex">
+                <li class="nav-item">
+                    <a href="#women" class="nav-link text-dark fw-bold">WOMEN</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#men" class="nav-link text-dark fw-bold">MEN</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#boy" class="nav-link text-dark fw-bold">BOYS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#girl" class="nav-link text-dark fw-bold">GIRLS</a>
+                </li>
+            </ul>
+            <!-- logo and icon login register -->
+            <div class="navbar gap-5">
+                <!-- logo -->
+                <a href="" class="fs-2 navbar-brand fw-bold me-5 p-0">ZANDO</a>
+                <div class="navbar d-none d-lg-flex gap-3">
+                    <!-- search input -->
+                    <input type="text" placeholder="Search" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" class="form-control shadow-none px-3" style="width: 35%;">
+                    <!-- icon -->
+                    <i class="bi bi-bell fs-5" style="cursor: pointer;"></i>
+                    <i class="bi bi-heart fs-5" style="cursor: pointer;"></i>
+                    <i class="bi bi-bag fs-5" style="cursor: pointer;"></i>
+                        
+                    <!-- button login and register -->
+                    <button class="btn btn-outline-dark " style="font-weight:500;">LOGIN</button>
+                    <button class="btn btn-outline-dark" style="font-weight:500;">REGISTER</button>
+                </div>
+            </div>
+            <!-- icon sidebar -->
+            <div class="d-flex d-lg-none align-items-center gap-3">
+                <i class="bi bi-search fs-3 d-flex d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop"></i>
+                <i class="bi bi-bag fs-3 d-flex d-lg-none"></i>
+                <i class="bi bi-list fs-1 d-flex d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#sidbar"></i>
+            </div>
+        </nav>
+        <nav id="nav-bottom" class="d-flex align-items-center justify-content-center text-danger fw-bold">
+            ចំណាយចាប់ពី 40$ FREE សេវាដឹកជញ្ជូន!
+        </nav>
+        <!-- sidebar -->
+        <div class="offcanvas w-75 d-lg-none offcanvas-start" data-bs-scroll="true" tabindex="-1" id="sidbar" aria-labelledby="offcanvasWithBothOptionsLabel">
+
+            <div class="offcanvas-header border-bottom" style="height: 9vh;">
+                <h2 class="text-dark fw-bold m-0">ZENDO</h2>
+                <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body bg-light p-0">
+                <ul class="nav flex-column">
+                    <li class="nav-item py-3">
+                        <a href="#women" class="nav-link text-dark fs-5">សម្លៀកបំពាក់នារី</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="#men" class="nav-link text-dark fs-5">សម្លៀកបំពាក់បុរស</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="#girl" class="nav-link text-dark fs-5">សម្លៀកបំពាក់ក្មេងស្រី</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="#boy" class="nav-link text-dark fs-5">សម្លៀកបំពាក់ក្មេងប្រុស</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="" class="nav-link text-dark fs-5">ចុះឈ្មោះ​/ចូលគណនី</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- modal search -->
+        <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+            <div class="container">
+                <div class="offcanvas-header ps-0 pt-5 pb-3 border-bottom border-dark">
+                    <input type="text" class="form-control ps-0 fs-5 shadow-none border-0" placeholder="ស្វែងរកទំនិញ">
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- main-content -->
+    <main>
+        <!-- Banner -->
+        <div class="container-fluid p-0">
+            <div id="banner-image" class="container position-relative">
+                <img src="./assets/image/50OFF_Main_ZANDO (2160x1066).jpg" class="w-100 h-100 object-fit-cover" alt="Banner-image">
+                <!-- container-button -->
+                <div id="main-btn-shop" class="position-absolute w-100 d-flex justify-content-center pb-4 pb-md-0">
+                    <button id="btn-shop" class="btn border-3 mx-1 py-md-2 px-md-4 text-light border-light">MEN</button>
+                    <button id="btn-shop" class="btn border-3 mx-1 py-md-2 px-md-4 text-light border-light">WOMEN</button>
+                </div>
+            </div>
+        </div>
+        <!-- logo company -->
+        <div class="container d-flex overflow-hidden overflow-x-scroll py-2 px-0">
+                <img id="logo-company" src="./assets/icon/Zando_Web-1.png" alt="Zando">
+                <img id="logo-company" src="./assets/icon/Ten11_Web-1.png" alt="Ten11">
+                <img id="logo-company" src="./assets/icon/Routine_Web-1.png" alt="Routine">
+                <img id="logo-company" src="./assets/icon/TagSpace_Web-1.png" alt="TagSpace">
+                <img id="logo-company" src="./assets/icon/361_Web-1.png" alt="361">
+                <img id="logo-company" src="./assets/icon/Sisburma_Web-1.png" alt="Sisburma">
+                <img id="logo-company" src="./assets/icon/Pomelo_Web-1.png" alt="Pomelo">
+                <img id="logo-company" src="./assets/icon/Gatoni_Web-1.png" alt="Gatoni">
+
+        </div>
+        <!-- curosel banner -->
+        <div id="carousel-banner" class="container bg-secondary p-0">
+            <div id="carouselExampleAutoplaying" class="carousel slide h-100" data-bs-ride="carousel">
+                <div class="carousel-inner h-100">
+                    <div class="carousel-item h-100 active">
+                        <img src="./assets/image/carousel1.jpg" class="d-block h-100 w-100" alt="...">
+                    </div>
+                    <div class="carousel-item h-100">
+                        <img src="./assets/image/carousel2.jpg" class="d-block h-100 w-100" alt="...">
+                    </div>
+                    <div class="carousel-item h-100">
+                        <img src="./assets/image/carousel3.jpg" class="d-block h-100 w-100" alt="...">
+                    </div>
+                    <div class="carousel-item h-100">
+                        <img src="./assets/image/carousel4.jpg" class="d-block h-100 w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+                <!-- best saller item -->
+        <div class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">Best Seller items 🔥</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/cloth01.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-20%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular Polo Shirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/cloth02.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-50%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.30 <del class="text-secondary">US $22.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Straight Denim Jean</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/cloth03.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-40%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $7.77 <del class="text-secondary">US $12.95</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular T-Shirts With Printed</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/cloth04.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-10%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $20.06 <del class="text-secondary">US $22.95</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Denim Jeans</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <!-- Women Product -->
+        <div id="women" class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">WOMEN PRODUCT</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothw01.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-50%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $8.55 <del class="text-secondary">US $16.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Mini Denim Skirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothw02.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-50%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.48 <del class="text-secondary">US $22.95</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Trousers With Elastic..</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothw03.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-50%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $5.48 <del class="text-secondary">US $10.95</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular Cropped T-Shirts</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothw04.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-50%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $4.48 <del class="text-secondary">US $8.95</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Cropped Textured T-Shirts</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <!-- Men Product -->
+        <div id="men" class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">MEN PRODUCT</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm01.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular T-Shirts With Printed</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm02.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Sweatpants</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm03.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Loose Fitted T-Shirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm04.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Trousers</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <!-- Boy Product -->
+        <div id="boy" class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">BOY PRODUCT</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm05.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular T-Shirts With Printed</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm06.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Sweatpants</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm07.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Loose Fitted T-Shirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm08.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Trousers</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <!-- Girl Product -->
+        <div id="girl" class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">GIRL PRODUCT</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm09.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular T-Shirts With Printed</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm10.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Sweatpants</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm11.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Loose Fitted T-Shirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/clothm12.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Trousers</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <!-- New Arrival, New Stride -->
+        <div id="girl" class="container pt-5">
+            <!-- title -->
+            <h2 class="fw-bolder">🏃 New Arrival, New Stride 👟</h2>
+            <!-- main card -->
+            <div class="container row m-auto p-0">
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/shose01.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Regular T-Shirts With Printed</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/shose02.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Sweatpants</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/shose03.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Loose Fitted T-Shirt</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-6 col-lg-3 mb-4" style="height: 550px;">
+                    <div class="card h-100">
+                        <div class="card-header position-relative p-0" style="height: 75%;">
+                            <img src="./assets/image/shose04.jpg" class="w-100 h-100 object-fit-cover" alt="">
+                            <button class="btn btn-danger py-0 fw-bold position-absolute" style="left: 15px; top: 10px;">-15%</button>
+                        </div>
+                        <div class="card-body" style="height: 25%;">
+                            <!-- price and icon -->
+                            <div class="d-flex justify-content-between">
+                                <!-- price -->
+                                <h5 class="text-danger">US $11.55 <del class="text-secondary">US $17.59</del>
+                                </h5>
+                                <!-- icon -->
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <!-- title -->
+                            <h6>Wide Leg Trousers</h6>
+                            <!-- button -->
+                            <div class="d-flex justify-content-between">
+                                <button class="btn col-8 btn-primary">Add to card</button>
+                                <button class="btn btn-success">Buy now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- map & contact -->
+    <div class="container-fluid py-4">
+        <h2 class="text-center mb-5">Contact Us</h2>
+        <!-- main container -->
+        <div class="container row m-auto p-0">
+            <!-- map -->
+            <div class="col-12 col-md-6 mb-4">
+                <iframe class="rounded-4 border border-3 border-secondary" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3715.4496710281533!2d104.89058089999999!3d11.562133200000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951adb4d4041d%3A0x8a90e729f62ad800!2sETEC%20Center!5e1!3m2!1sen!2skh!4v1771993230687!5m2!1sen!2skh" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <!-- form contact -->
+            <div class="col-12 col-md-6 mb-4">
+                <form class="border border-3 border-secondary rounded-4 p-4 h-100">
+                    <div class="mb-4">
+                        <input type="text" class="form-control shadow-none fs-5 py-2" placeholder="Your name">
+                    </div>
+                    <div class="mb-4">
+                        <input type="email" class="form-control shadow-none fs-5 py-2" placeholder="Your email address">
+                    </div>
+                    <div class="mb-4">
+                        <textarea rows="4" class="form-control shadow-none fs-5 p-3" placeholder="Your message"></textarea>
+                    </div>
+                    <div class="d-flex justify-content-end">
+                        <button class="btn btn-outline-primary w-100 btn-lg">Send</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="container-fluid border-top p-0">
+        <div class="container p-0">
+            <!-- media -->
+            <div class="container row m-auto py-4 p-0">
+                <div class="col-12 col-md-4">
+                    <h2 class="fw-bold py-3 pb-md-3">Zendo Shop</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos vel ipsam, odio obcaecati atque ullam velit qui. Voluptatem saepe doloribus voluptates harum necessitatibus. Natus, optio!</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h2 class="fw-bold py-3 pb-md-3">Get In Touch</h2>
+                    <p class="m-0 pb-1">Address : ETEC Center & Kru IT Solution</p>
+                    <p class="m-0 pb-1">Email : emailcenter@gmail.com</p>
+                    <p class="m-0 pb-1">Phone : 885#123456789</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h2 class="fw-bold py-3 pb-md-3">Newsleter</h2>
+                    <p class="m-0 pb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam quaerat ut neque error? Reprehenderit cumque, accusamus quae magnam quas libero.</p>
+                    <input id="email-form" type="text" class="form-control shadow-none bg-light py-3" placeholder="Youe email address">
+                </div>
+            </div>
+        </div>
+        <!-- info build -->
+        <h5 class="text-center py-4 m-0 px-3 text-black" style="background-color: rgb(214, 204, 214);">&copy; Zendo Shop . All Right Reserverd | Build By Justmereunz</h5>
+    </footer>
+</body>
+</html>

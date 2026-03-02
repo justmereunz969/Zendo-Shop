@@ -1,0 +1,47 @@
+#banner-image{
+    height: 90vh !important;
+}
+#main-btn-shop{
+    left: 50%;
+    top: 90%;
+    transform: translate(-50%,-50%);
+}
+#btn-shop{
+    transition: all .3s ease-in-out;
+    box-shadow: 0px 0px 13px white;
+}
+#btn-shop:hover{
+    transform: translate(-7px);
+    box-shadow: 0px 5px 13px rgba(0, 0, 0, 0.405);
+    transition: all .3s ease-in-out;
+}
+#logo-company{
+    width: 220px;
+}
+#carousel-banner{
+    height: 350px;
+}
+/* phone */
+@media screen and (max-width:576px){
+    #banner-image{
+        height: 30vh !important;
+    }
+    #logo-company{
+        width: 100px;
+    }
+    #carousel-banner{
+        height: 100px;
+    }
+}
+/* tablet */
+@media screen and (min-width:577px) and (max-width:993px){
+    #banner-image{
+        height: 40vh !important;
+    }
+    #logo-company{
+        width: 150px;
+    }
+    #carousel-banner{
+        height: 220px;
+    }
+}
